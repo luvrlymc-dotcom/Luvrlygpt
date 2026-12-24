@@ -29,7 +29,7 @@ app.use(fileUpload({
 }));
 
 // Gist RAW.
-const GIST_RAW_URL = "https://gist.githubusercontent.com/luvrlymc-dotcom/24b0f6e76b98646c3aa2eb486972b41e/raw/68a76cd6e1939bac0e43afb6d96aa7572ebe4efc/git2";
+const GIST_RAW_URL = "https://gist.githubusercontent.com/luvrlymc-dotcom/24b0f6e76b98646c3aa2eb486972b41e/raw/fca7ac12686321a916e5d7cce444cc5bc3451590/git2";
 
 // Cache
 let cachedHTML = "<h1>Server is starting...</h1>";
